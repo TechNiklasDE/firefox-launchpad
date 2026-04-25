@@ -1,0 +1,30 @@
+{
+"manifest_version": 3,
+"name": "Launchpad",
+"version": "1.1.0",
+"description": "Ein Dashboard für den schnellen Zugriff auf Web-Anwendungen mit Tab- oder Fenster-Option.",
+"author": "Niklas Weinmann",
+"permissions": [
+"storage",
+"tabs",
+"windows"
+],
+"icons": {
+"48": "icon.png",
+"96": "icon.png",
+"128": "icon.png"
+},
+"action": {
+"default_title": "Launchpad öffnen",
+"default_popup": "launchpad.html",
+"default_icon": "icon.png"
+},
+"sidebar_action": {
+"default_title": "Launchpad",
+"default_panel": "launchpad.html",
+"default_icon": "icon.png"
+},
+"chrome_url_overrides": {
+"newtab": "launchpad.html"
+}
+}
